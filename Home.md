@@ -9,4 +9,5 @@ Project Deliverables:
    3. [OOA CRC cards](https://github.com/CMPUT301W22T33/QR-Code-Pursuit/blob/main/CMPUT301%20project%20part%202%20crc.drawio.pdf)
 * Part 3
 * Part 4
+   1. [Meeting March 25](https://github.com/CMPUT301W22T33/QR-Code-Pursuit/blob/main/meet/march25.txt)
 * Part 5
